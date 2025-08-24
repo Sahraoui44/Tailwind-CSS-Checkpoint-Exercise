@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>My Portfolio</title>
+</head>
+<body class="font-sans text-gray-900">
+
+  <!-- Header -->
+  <header class="flex justify-between items-center p-6 bg-gray-900 text-white">
+    <h1 class="text-2xl font-bold">SAHRAOUI ABDELLAH</h1>
+    <nav class="space-x-6">
+      <a href="#" class="hover:text-gray-400">Home</a>
+      <a href="#" class="hover:text-gray-400">Projects</a>
+      <a href="#" class="hover:text-gray-400">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="h-[70vh] bg-cover bg-center flex flex-col justify-center items-center text-center text-white" style="background-image: url('https://picsum.photos/1200/600');">
+    <h2 class="text-4xl md:text-6xl font-bold mb-4">Hi, I’m ABDELLAH</h2>
+    <p class="text-lg md:text-2xl">hardware and software engineer</p>
+  </section>
+
+  <!-- Skills -->
+  <section class="py-12 px-6">
+    <h3 class="text-3xl font-bold text-center mb-8">My Skills</h3>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      <div class="p-4 bg-gray-100 rounded-lg shadow">HTML</div>
+      <div class="p-4 bg-gray-100 rounded-lg shadow">CSS</div>
+      <div class="p-4 bg-gray-100 rounded-lg shadow">pcb and electronis</div>
+      <div class="p-4 bg-gray-100 rounded-lg shadow">3d cad modeling</div>
+      <div class="p-4 bg-gray-100 rounded-lg shadow">Tailwind</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="py-12 px-6 bg-gray-50">
+    <h3 class="text-3xl font-bold text-center mb-8">Projects</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-4 shadow rounded-lg">
+        <img src="https://picsum.photos/400/200" class="rounded mb-4" />
+        <h4 class="text-xl font-semibold">html css projects</h4>
+        <p class="text-gray-600">I did a lot of projects like Portfolio,E-shops,etc.... .</p>
+      </div>
+      <div class="bg-white p-4 shadow rounded-lg">
+        <img src="https://picsum.photos/401/200" class="rounded mb-4" />
+        <h4 class="text-xl font-semibold">electronics</h4>
+        <p class="text-gray-600">I make custom cercuit bords and various arduino projects.</p>
+      </div>
+      <div class="bg-white p-4 shadow rounded-lg">
+        <img src="https://picsum.photos/402/200" class="rounded mb-4" />
+        <h4 class="text-xl font-semibold">3d cad modeling </h4>
+        <p class="text-gray-600">I combine the elecronic parts with a 3d printed module to make the projects moer profesionel.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="py-12 px-6">
+    <h3 class="text-3xl font-bold text-center mb-8">Contact Me</h3>
+    <form class="max-w-lg mx-auto space-y-4">
+      <input type="text" placeholder="Your Name" class="w-full p-3 border rounded" />
+      <input type="email" placeholder="Your Email" class="w-full p-3 border rounded" />
+      <textarea placeholder="Your Message" class="w-full p-3 border rounded"></textarea>
+      <button class="w-full bg-gray-900 text-white py-3 rounded hover:bg-gray-700">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center p-6">
+    <div class="flex justify-center space-x-4 mb-4">
+      <a href="#">Thank you</a>
+    </div>
+    <p>&copy; 2025 Sahraoui Abdellah. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
